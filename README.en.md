@@ -19,6 +19,7 @@ A local AI illustration studio for Windows. Compose a scene from text, use a cha
 - Drop a Krea 2 diffusion `.safetensors` file on the home screen or canvas. Review the main model, encoder and VAE before saving. **原地使用** in Local models keeps the original file in place. Dropping an existing matching file reuses it.
 - **More room to write.** Drag the top of the prompt box to resize it or double-click to reset it. Click the expand button or press `Alt + Enter` to open the larger editor. Use `Esc` to return. Text size, selection and undo history are preserved when switching views.
 - Positive and negative prompts each accept up to 12,000 Unicode characters. Drag text, images, masks, pose data and workflow JSON onto the relevant controls. Confirm the destination before replacing existing work.
+- Click LoRA cards to add layers in order. Click a selected card again to remove it. To delete a saved recipe, click **删除配方** next to **已存配方** and confirm the name. The current stack, LoRA files and artwork stay intact.
 - The LoRA stack holds up to 16 entries, including paused layers. Advanced mode has separate Model and CLIP strengths. CLIP strength only affects adapters that contain text encoder updates.
 - To move a person, select **构图** under Art direction. With a single pose skeleton, use **按构图对齐骨架** to stage a position change. Review it and apply. Text directions alone cannot enforce exact geometry.
 - To edit part of an image, paint over the area. Choose **微调** to preserve its overall form, **替换** to replace an object or **消除** to remove it. Check the outline before rendering.
@@ -51,7 +52,7 @@ The two setup wizard examples show v1.8.5. The version label follows your downlo
 
 ### 1. Choose where to install
 
-Download **HuiFrame-1.9.1-Windows-x64.exe** from [Releases](https://github.com/1dryiwu1/HuiFrame/releases/latest) and double-click the downloaded file. GitHub’s automatic source archives contain only the contents of this public documentation repository. Use 64-bit Windows 10 or 11 with a compatible NVIDIA GPU and driver supporting CUDA 13. Install the driver separately. The launcher checks `nvidia-smi`. VRAM requirements vary by canvas size and features.
+Download **HuiFrame-1.9.2-Windows-x64.exe** from [Releases](https://github.com/1dryiwu1/HuiFrame/releases/latest) and double-click the downloaded file. GitHub’s automatic source archives contain only the contents of this public documentation repository. Use 64-bit Windows 10 or 11 with a compatible NVIDIA GPU and driver supporting CUDA 13. Install the driver separately. The launcher checks `nvidia-smi`. VRAM requirements vary by canvas size and features.
 
 1. Choose **浏览** (Browse) or type a writable local folder. The optional checkbox adds a desktop shortcut. Canceling the picker starts no downloads.
 2. Check the free space and choose **开始安装** (Install). For an upgrade or a retry, choose the folder **containing** `HuiFrameData` and click **继续安装** (Continue). Choosing a different folder leaves your previous files in place.
@@ -117,7 +118,7 @@ In the installer, select **复用已有 ComfyUI…** to choose a trusted portabl
 ```powershell
 $env:HUIFRAME_ENGINE = Read-Host 'ComfyUI folder containing main.py'
 $env:HUIFRAME_ENGINE_PYTHON = Read-Host 'Full path to the engine python.exe'
-$exe = (Resolve-Path -LiteralPath '.\HuiFrame-1.9.1-Windows-x64.exe').Path
+$exe = (Resolve-Path -LiteralPath '.\HuiFrame-1.9.2-Windows-x64.exe').Path
 & $exe --choose-location
 ```
 

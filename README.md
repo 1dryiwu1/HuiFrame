@@ -22,6 +22,7 @@
 - **放大写提示词**　拖动输入框顶边调整高度，双击恢复。点「放大」或按 `Alt + Enter` 打开大窗口，按 `Esc` 回到原处。支持调字号，切换时保留选区和撤销记录。
 - 正文和负面提示词各支持 12,000 字。支持拖入 TXT、图片、蒙版、骨架与工作流 JSON。根据落点选择用途，确认覆盖前可以取消。
 - 叠加 LoRA 时可保存 16 层，逐层暂停、恢复。在高级模式独立调整 Model 和 CLIP。只有含文本编码器增量的权重，才能单独影响 CLIP。详见[叠加与调权](START.md#调整叠加的-lora)。
+- **点选 LoRA**　在「画风与 LoRA」依次点卡片加入队列，再点移除。卡片角标显示叠加顺序。「已存配方」旁的「删除配方」只删除选中的保存记录，当前图层、权重文件和作品都会保留。
 - **给朋友分享 LoRA 配方**　Krea 2 可以把当前组合或资料库里的画风配方导出为 JSON。对方拖入后先核对本机文件，缺少的层可以替换或暂停。文件会包含 LoRA 文件名、触发词和角色外观词，分享前请检查。[配方导入与导出](START.md#分享-lora-配方)
 - 调位置，在「艺术编排 → 构图」选主体位置。已有单人动作骨架时，可预览位置差异，点「按构图对齐骨架」后应用。普通编排通过提示词引导，无法保证精确几何位置。
 - 改局部，拖入原图后涂红要改的地方。保留原形选「微调」，更换物件选「替换」，去掉物件选「消除」。先看边缘，再生成。
@@ -50,7 +51,7 @@
 
 ### 1. 双击下载的 EXE，选择安装文件夹
 
-在 [Releases](https://github.com/1dryiwu1/HuiFrame/releases/latest) 下载 **HuiFrame-1.9.1-Windows-x64.exe**。下载文件可以留在「下载」目录。GitHub 自动生成的 Source code 压缩包只包含公开说明与帮助资料。推荐 64 位 Windows 10/11、兼容 CUDA 13 的 NVIDIA 显卡及驱动。驱动需自行安装，启动器会检查 `nvidia-smi`。显存占用会随画幅和功能组合变化。
+在 [Releases](https://github.com/1dryiwu1/HuiFrame/releases/latest) 下载 **HuiFrame-1.9.2-Windows-x64.exe**。下载文件可以留在「下载」目录。GitHub 自动生成的 Source code 压缩包只包含公开说明与帮助资料。推荐 64 位 Windows 10/11、兼容 CUDA 13 的 NVIDIA 显卡及驱动。驱动需自行安装，启动器会检查 `nvidia-smi`。显存占用会随画幅和功能组合变化。
 
 1. 双击安装包，点「浏览」选择一个有写入权限的本地文件夹，也可以直接输入完整路径。可选「在桌面创建快捷方式」。取消或关闭这一步不会下载组件。
 2. 确认路径和磁盘余量，点「开始安装」。原目录有绘帧数据时会显示「继续安装」。选择包含 `HuiFrameData` 的上一级目录即可复用旧环境。另选空目录会新建一套环境，原有文件留在原处。
@@ -126,7 +127,7 @@
 ```powershell
 $env:HUIFRAME_ENGINE = Read-Host 'ComfyUI folder containing main.py'
 $env:HUIFRAME_ENGINE_PYTHON = Read-Host 'Full path to the engine python.exe'
-$exe = (Resolve-Path -LiteralPath '.\HuiFrame-1.9.1-Windows-x64.exe').Path
+$exe = (Resolve-Path -LiteralPath '.\HuiFrame-1.9.2-Windows-x64.exe').Path
 & $exe --choose-location
 ```
 
