@@ -1,0 +1,45 @@
+绘帧 HuiFrame 使用许可 / HuiFrame Software License
+自 1.9.0 起适用 / Effective from v1.9.0
+
+Copyright (c) 2026–2027 HuiFrame contributors. All rights reserved.
+
+你可以下载、安装、运行和更新绘帧的官方发行版，并可为自己保留备份。
+本许可未授权复制发布绘帧的新增专有代码或将其作为开源代码再许可。
+你可以分享官方发布页链接。你的输入和创作成果不因本许可而转让给绘帧。
+使用者应遵守所用模型、插件、素材及第三方软件各自的许可。
+
+You may download, install, use, update and keep backup copies of official
+HuiFrame releases. This grant does not license redistribution or open-source
+relicensing of the new proprietary code. You may share the official release
+page. No ownership of your inputs or artwork transfers to HuiFrame under
+these terms. Respect the applicable terms for models, plugins, media and
+other third-party components.
+
+此前按 MIT 许可提供的绘帧代码仍适用原许可。第三方权利与法定权利不受影响。
+详见 THIRD_PARTY_NOTICES.md。以下原始声明仅适用于按 MIT 许可提供的部分。
+
+Previously MIT-licensed HuiFrame code retains the original license below.
+Third-party and statutory rights remain unaffected. See THIRD_PARTY_NOTICES.md.
+The following notice applies only to the MIT-licensed portions.
+
+MIT License
+
+Copyright (c) 2026 HuiFrame contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

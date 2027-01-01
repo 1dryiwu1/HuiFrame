@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 480" width="1440" height="480" role="img" aria-labelledby="title desc">
+  <title id="title">HuiFrame · 绘帧</title>
+  <desc id="desc">本地图像创作工作台。一只白色纸鹤飞过钴蓝色的圆形刻度盘。</desc>
+  <defs>
+    <linearGradient id="page" x2="1" y2=".35">
+      <stop stop-color="#fcfbf7"/><stop offset=".5" stop-color="#f0f4f7"/><stop offset="1" stop-color="#e0e8f3"/>
+    </linearGradient>
+    <radialGradient id="dial" cx=".29" cy=".19" r=".92">
+      <stop stop-color="#527fff"/><stop offset=".68" stop-color="#204cca"/><stop offset="1" stop-color="#142f86"/>
+    </radialGradient>
+    <linearGradient id="white" x1=".62" y1="0" x2=".47" y2="1">
+      <stop stop-color="#fff"/><stop offset=".55" stop-color="#f9faff"/><stop offset="1" stop-color="#d0daf4"/>
+    </linearGradient>
+    <linearGradient id="silver" x2=".78" y2=".9">
+      <stop stop-color="#fff"/><stop offset=".6" stop-color="#ccd8f3"/><stop offset="1" stop-color="#6b88c6"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" y1="1" x2=".6" y2="0">
+      <stop stop-color="#3a559e"/><stop offset=".55" stop-color="#91aae0"/><stop offset="1" stop-color="#dfe7fa"/>
+    </linearGradient>
+    <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r=".9" fill="#162752"/>
+    </pattern>
+    <pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(22)">
+      <path d="M0 0V6" stroke="#143fb5" stroke-width="1.6"/>
+    </pattern>
+    <g id="cross" stroke="#34486f" stroke-width="1.4" fill="none">
+      <circle r="6"/><path d="M-12 0H12M0-12V12"/>
+    </g>
+    <path id="star" fill="#244ed0" d="M0-17Q1-2 13 0Q1 1 0 17Q-1 1-13 0Q-1-2 0-17Z"/>
+    <g id="bird">
+      <path d="M0 0 26-32 22-8 56-22 26 7 19 10Z" fill="#254dcc"/>
+      <path d="M0 0 22-8 19 10Z" fill="#142d83"/>
+      <path d="M22-8 56-22 26 7Z" fill="#7398ff"/>
+    </g>
+  </defs>
+  <path fill="url(#page)" d="M0 0H1440V480H0Z"/>
+  <path fill="url(#dots)" opacity=".14" d="M1210 0H1440V480H1035Z"/>
+  <path fill="url(#lines)" opacity=".13" d="M584 480H746L1115 0H1082Z"/>
+  <g stroke="#223966" fill="none">
+    <path opacity=".21" d="M72 0V480M0 56H1440M0 424H1440M1368 0V480M691 0V480M559 480 1393 0M699 0 1384 480M1107 0V480"/>
+    <path stroke-dasharray="4 7" opacity=".36" d="M601 310H1440M793 0V480M912 480 1277 0"/>
+  </g>
+  <g transform="translate(1044 240)" fill="none" stroke="#233d72">
+    <circle r="288" opacity=".28"/><circle r="264" stroke-dasharray="2 8" opacity=".6"/>
+    <circle r="227" stroke-dasharray="142 51 12 38 40 302" stroke-width="2"/>
+    <circle r="215" stroke-width="10" stroke-dasharray="1 6.036"/>
+    <circle r="211" stroke-width="18" stroke-dasharray="2.5 52.74"/>
+    <ellipse rx="386" ry="87" transform="rotate(-24)"/>
+    <ellipse rx="386" ry="87" transform="rotate(-23)" stroke-opacity=".35"/>
+    <circle cx="8" cy="9" r="190" fill="url(#dots)" stroke="none"/>
+    <circle r="190" fill="url(#dial)"/>
+    <circle r="190" fill="url(#dots)" opacity=".28"/>
+    <g stroke="#fff" stroke-opacity=".46">
+      <circle r="178" stroke-width="2" stroke-dasharray="1 6"/>
+      <circle r="145"/><circle r="103" stroke-dasharray="52 5 2 5"/>
+      <ellipse rx="77" ry="188" transform="rotate(35)"/>
+      <ellipse rx="190" ry="66" transform="rotate(-24)"/>
+      <path d="M-190 0H190M0-190V190M-133-133 133 133M-133 133 133-133"/>
+    </g>
+  </g>
+  <use xlink:href="#cross" x="72" y="56"/><use xlink:href="#cross" x="72" y="424"/>
+  <use xlink:href="#cross" x="1368" y="56"/><use xlink:href="#cross" x="1368" y="424"/>
+  <use xlink:href="#star" x="804" y="98"/><use xlink:href="#star" x="1298" y="329"/>
+  <use xlink:href="#star" transform="translate(725 279) scale(.6)"/>
+  <use xlink:href="#bird" transform="translate(1240 83) rotate(-12) scale(.86)"/>
+  <use xlink:href="#bird" transform="translate(1297 101) rotate(21) scale(.48)"/>
+  <use xlink:href="#bird" transform="translate(725 400) rotate(5) scale(.68)"/>
+  <circle cx="939" cy="150" r="47" fill="#ff7744"/>
+  <circle cx="939" cy="150" r="52" fill="none" stroke="#ff956b"/>
+  <!-- One sheet, with the rear wing folded away from the light. -->
+  <g stroke-linejoin="round">
+    <path d="M787 239 872 180 997 262 931 68 1056 227 1206 53 1167 224 1300 157 1119 347 1039 364 990 334 877 205Z" fill="#102a7e" opacity=".44" transform="translate(3 10)"/>
+    <path d="M931 68 1056 227 1027 296 997 262Z" fill="url(#silver)" stroke="#849bca"/>
+    <path d="M931 68 997 262 1027 296Z" fill="url(#shade)"/>
+    <path d="M931 68 1056 227 1014 248Z" fill="url(#white)"/>
+    <path d="M1056 227 1014 248 1027 296Z" fill="#718cca"/>
+    <path d="M1084 266 1300 157 1119 347 1039 364 990 334Z" fill="url(#silver)" stroke="#8297ca"/>
+    <path d="M1084 266 1300 157 1141 278Z" fill="url(#white)"/>
+    <path d="M1119 347 1141 278 1300 157Z" fill="url(#shade)"/>
+    <path d="M990 334 1056 227 1141 278 1119 347Z" fill="url(#shade)"/>
+    <path d="M787 239 872 180 904 189 1027 279 990 334 877 205Z" fill="url(#white)" stroke="#7a93c1"/>
+    <path d="M787 239 872 180 877 205Z" fill="url(#silver)"/>
+    <path d="M787 239 877 205 904 189Z" fill="#94a9d7"/>
+    <path d="M877 205 1027 279 990 334Z" fill="url(#shade)"/>
+    <path d="M990 334 1206 53 1167 224 1119 347 1039 364Z" fill="url(#white)" stroke="#8098c4"/>
+    <path d="M990 334 1206 53 1076 286Z" fill="#fff"/>
+    <path d="M1206 53 1076 286 1167 224Z" fill="url(#silver)"/>
+    <path d="M990 334 1167 224 1119 347Z" fill="url(#shade)"/>
+    <path d="M990 334 1076 286 1119 347Z" fill="url(#silver)"/>
+    <path d="M990 334 1119 347 1039 364Z" fill="url(#white)"/>
+  </g>
+  <g fill="#1b273a" font-family="Consolas,'Courier New',monospace" font-size="15" letter-spacing="3">
+    <rect x="109" y="102" width="13" height="13" fill="#ff7541"/>
+    <text x="140" y="115">LOCAL IMAGE STUDIO</text>
+    <text x="108" y="388" letter-spacing="2">WINDOWS</text>
+    <path d="M196 383H241" stroke="#293b5e"/>
+    <text x="257" y="388" letter-spacing="2">LOCAL INFERENCE</text>
+    <text x="1320" y="405" font-size="13">01</text>
+    <path d="M1194 401H1305" stroke="#233e71" stroke-width="16" stroke-dasharray="1 4 3 4 2 1 1 1 5 2 1 3"/>
+  </g>
+  <text x="99" y="262" font-family="'Bodoni MT','Times New Roman',serif" font-size="148" letter-spacing="-7" fill="#202633">Hui<tspan fill="#234ccc" font-style="italic">Frame</tspan></text>
+  <g font-family="'STZhongsong','SimSun','Noto Serif CJK SC',serif" fill="#1f293c">
+    <text x="108" y="325" font-size="38" letter-spacing="8">绘帧</text>
+    <path d="M216 312H272" stroke="#26334d" stroke-width="1.5"/>
+    <text x="292" y="322" font-size="25" letter-spacing="5">本地图像创作工作台</text>
+  </g>
+  <use xlink:href="#star" transform="translate(592 312) scale(.64)"/>
+</svg>
